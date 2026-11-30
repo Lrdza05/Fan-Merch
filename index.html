@@ -55,7 +55,7 @@
 <main>
 
   <!--=========-Seccion del Hero-==========!-->
-<section class="intro" aria-labelledby="intro-title">
+<section class="intro" aria-labelledby="intro-title" id="inicio">
       <p class="intro-eyebrow">BIENVENIDO A SHOP RECORDS</p>
       <h1 class="intro-title" id="intro-title">Tu musica.<br><span>Tus gustos.</span></h1>
       <p class="intro-description">La mejor musica solo para ti.</p>
@@ -73,7 +73,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -154,7 +154,7 @@
     </section>
 
     <!--SECCION PRODUCTOS servicios-->
-       <section id="productos" class="products">
+       <section id="productos" class="About">
       <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Shop Records</p>
@@ -199,6 +199,63 @@
               <button type="button" class="btn card" onclick="openModal('modal-Merch')">Ver todos</button>
             </div>
           </article>
+
+
+          <!--PRODUCTO 4-->
+          
+          <article class="product-card reveal">
+            <img src="img/merch8.png" alt="Vinilo">
+            <div class="product-body">
+              <span class="tag">Vinilo</span>
+              <h3>Book</h3>
+              <p class="price">$1000 MXN</p>
+              <p class="description">Edicion 3er Aniversario.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Vinilo')">Ver todos</button>
+            </div>
+          </article>
+
+
+          <!--PRODUCTO 5-->
+          
+          <article class="product-card reveal">
+            <img src="img/merch9.png" alt="CD HouseWife">
+            <div class="product-body">
+              <span class="tag">CD</span>
+              <h3>CD</h3>
+              <p class="price">$500 MXN</p>
+              <p class="description">CD single.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-CD')">Ver todos</button>
+            </div>
+          </article>
+
+
+        <!--PRODUCTO 6-->
+          
+          <article class="product-card reveal">
+            <img src="img/merch10.png" alt="Ocean Blvd">
+            <div class="product-body">
+              <span class="tag">Vinilo</span>
+              <h3>CD</h3>
+              <p class="price">$800 MXN</p>
+              <p class="description">Noveno album de su discografia.</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Ocean')">Ver todos</button>
+            </div>
+          </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
           </div>
           </div>
         </section>
@@ -369,7 +426,7 @@
     </div>
   </div>
 
-
+<!--Modal tarjeta 2-->
 <div id="modal-Nuevo" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Nuevo-Title">
     <div class="modal-panel">
       <div class="modal-image">
@@ -392,7 +449,7 @@
   </div>
 
 
-
+<!--Modal tarjeta 3-->
   <div id="modal-Merch" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Merch-Title">
     <div class="modal-panel">
       <div class="modal-image">
@@ -412,6 +469,76 @@
         <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero apartar el sueter')">Pedir por WhatsApp</button>
     </div>
   </div>
+
+
+<!--Modal tarjeta 4-->
+  <div id="modal-Vinilo" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Merch-Title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="/img/merch8.png" alt="Sueter.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Vinilo')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Nuevo">Vinilo</h2>
+        <p class="price">$1000 MXN</p>
+        <p>Versión 3er Aniversario.</p>
+        <h3>Limitados</h3>
+        <ul>
+          <li>Vinilo</li>
+          <li>Exclusivos</li>
+          <li>Limitado</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero apartar el sueter')">Pedir por WhatsApp</button>
+    </div>
+  </div>
+
+<!--Modal tarjeta 5-->
+  <div id="modal-CD" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Merch-Title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="/img/merch9.png" alt="Sueter.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-CD')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Nuevo">HouseWife CD</h2>
+        <p class="price">$500 MXN</p>
+        <p>LIMITADO.</p>
+        <h3>Single</h3>
+        <ul>
+          <li>Exclusivo</li>
+          <li>TateMc Rae</li>
+          <li>CD</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero apartar el sueter')">Pedir por WhatsApp</button>
+    </div>
+  </div>
+
+  <!--Modal tarjeta 6-->
+  <div id="modal-Ocean" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Merch-Title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="/img/Merch10.png" alt="Sueter.">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Ocean')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Nuevo">Vinilo</h2>
+        <p class="price">$800 MXN</p>
+        <p>Ocean Blvd.</p>
+        <h3>Noveno Album</h3>
+        <ul>
+          <li>Album</li>
+          <li>Nuevo</li>
+          <li>Precio especial</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero apartar el sueter')">Pedir por WhatsApp</button>
+    </div>
+  </div>
+
+
+
+
+
+
 
 
 
